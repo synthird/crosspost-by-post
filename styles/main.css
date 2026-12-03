@@ -25,15 +25,15 @@ body {
 	font-family: monospace;
 }
 
-kbd {
-	background-color: light-dark(rgb(206, 206, 206), rgb(73, 73, 73));
-	padding: 0.2%;
-}
-
 textarea {
 	width: 99.5%;
 	height: 11em;
 	margin-bottom: 0.4em;
+}
+
+kbd {
+	background-color: light-dark(rgb(206, 206, 206), rgb(73, 73, 73));
+	padding: 0.2%;
 }
 
 input[type="radio"] {
