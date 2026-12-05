@@ -16,10 +16,6 @@ body, textarea {
 	font-size: large;
 }
 
-img, kbd {
-	border-radius: 0.2em;
-}
-
 body {
 	background-color: var(--background-colour);
 	font-family: monospace;
@@ -33,7 +29,8 @@ textarea {
 
 kbd {
 	background-color: light-dark(rgb(206, 206, 206), rgb(73, 73, 73));
-	padding: 0.2%;
+	padding: 0.22%;
+	border-radius: 1em;
 }
 
 input[type="radio"] {
@@ -48,6 +45,10 @@ a {
 
 a:hover {
 	text-decoration: underline;
+}
+
+img {
+	border-radius: 0.2em;
 }
 
 img:hover {
